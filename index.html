@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف الشخصي | راجية يسري</title>
+    <style>
+        :root {
+            --bg-pink: #fdf2f8; 
+            --header-pink: #db2777; 
+            --accent-pink: #f472b6; 
+            --card-white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: var(--bg-pink);
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .main-card {
+            background: var(--card-white);
+            width: 100%;
+            max-width: 480px;
+            border-radius: 35px;
+            box-shadow: 0 15px 35px rgba(219, 39, 119, 0.1);
+            overflow: hidden;
+            border: 1px solid #fae8ff;
+        }
+
+        .header-top {
+            background: linear-gradient(135deg, #db2777 0%, #f472b6 100%);
+            padding: 40px 20px;
+            color: white;
+            text-align: center;
+        }
+
+        .header-top h1 { font-size: 26px; margin: 0; font-weight: 800; }
+        .header-top p { font-size: 14px; margin-top: 8px; opacity: 0.9; }
+
+        .content-area { padding: 25px; }
+
+        /* قسم الهدف المهني */
+        .objective-section {
+            background: #fff;
+            border: 1px dashed var(--accent-pink);
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .objective-title {
+            color: var(--header-pink);
+            font-weight: bold;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .objective-text {
+            color: #475569;
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .info-box {
+            background: #fff5f8;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            border-right: 4px solid var(--accent-pink);
+        }
+
+        .label { color: #9d174d; font-size: 13px; font-weight: bold; }
+        .value { color: #1e293b; font-size: 14px; font-weight: 600; }
+
+        .skills-container { margin-top: 20px; }
+        .skills-title {
+            display: block;
+            text-align: center;
+            font-size: 14px;
+            color: var(--header-pink);
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .skill-item {
+            padding: 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .s1 { background: #fdf2f8; color: #be185d; }
+        .s2 { background: #f0fdf4; color: #15803d; }
+        .s3 { background: #eff6ff; color: #1d4ed8; }
+        .s4 { background: #fff7ed; color: #c2410c; }
+
+        .btn-contact {
+            display: block;
+            background: #be185d;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            padding: 14px;
+            margin: 20px 25px 25px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 15px;
+            box-shadow: 0 4px 12px rgba(190, 24, 93, 0.2);
+        }
+
+        .footer { text-align: center; font-size: 10px; color: #f472b6; padding-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="main-card">
+    <div class="header-top">
+        <h1>راجية يسري حسن</h1>
+        <p>جامعة عين شمس | كلية التربية</p>
+    </div>
+
+    <div class="content-area">
+        <div class="objective-section">
+            <span class="objective-title">✨ رؤيتي المهنية</span>
+            <p class="objective-text">
+                أطمح لدمج التكنولوجيا بالإبداع لتطوير بيئات تعلم رقمية تفاعلية، تساهم في بناء جيل مبدع ومتمكن تقنياً، وترك بصمة مميزة في عالم تكنولوجيا التعليم.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <span class="label">التخصص:</span>
+            <span class="value">تكنولوجيا تعليم رقمي</span>
+        </div>
+        <div class="info-box">
+            <span class="label">المقرر:</span>
+            <span class="value">تصميم مواقع</span>
+        </div>
+        <div class="info-box" style="direction: ltr;">
+            <span class="value" style="font-size: 12px;">free_edu2324018@edu.asu.edu.eg</span>
+            <span class="label">:Email</span>
+        </div>
+
+        <div class="skills-container">
+            <span class="skills-title">── أبرز مهاراتي ──</span>
+            <div class="skills-grid">
+                <div class="skill-item s1">تطوير واجهات الويب</div>
+                <div class="skill-item s2">تصميم المحتوى الرقمي</div>
+                <div class="skill-item s3">الذكاء الاصطناعي التعليمي</div>
+                <div class="skill-item s4">إدارة أنظمة التعلم</div>
+            </div>
+        </div>
+    </div>
+
+    <a href="mailto:free_edu2324018@edu.asu.edu.eg" class="btn-contact">تواصل معي</a>
+    <div class="footer">صُنع بكل حب بواسطة راجية يسري © 2026</div>
+</div>
+
+</body>
+</html>
